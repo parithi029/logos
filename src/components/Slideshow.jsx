@@ -5,35 +5,35 @@ import { AnimatePresence, motion } from "motion/react";
 
 const slides = [
   {
-    src: "logos/images/logo/logo1.webp", 
+    src: "./images/logo/logo1.webp", 
     caption: "Luminatech: Illumination and Ideas",
     description: "Modern tech logo using a minimal lightbulb motif to symbolize innovation and clarity. Designed in Adobe Illustrator."
   },
   
   // 2. FREELANCEFLOW (The 'F' with wave) - Likely logo.jpg
   {
-    src: "logos/images/logo/logo.webp", 
+    src: "./images/logo/logo.webp", 
     caption: "FreelanceFlow: Dynamic F Mark",
     description: "Monogram logo combining the letter 'F' with flowing wave lines, representing smooth, adaptive service. Designed in Adobe Illustrator."
   },
   
   // 3. BLOOMIFY (The Butterfly) - Likely logo2.jpg
   {
-    src: "logos/images/logo/logo2.webp", 
+    src: "./images/logo/logo2.webp", 
     caption: "Bloomify: Organic Lifestyle Brand",
     description: "Hand-drawn style butterfly mark and custom script typography, conveying growth and natural beauty for a lifestyle brand. Designed in Adobe Illustrator."
   },
   
   // 4. ECHOPULSE (The Target/Sound Waves) - Likely logo3.jpg
   {
-    src: "logos/images/logo/logo3.webp", 
+    src: "./images/logo/logo3.webp", 
     caption: "EchoPulse: Digital Strategy & Targeting",
     description: "Abstract mark blending target and sound wave motifs in a monochromatic palette to signify precision, data, and digital connection. Designed in Adobe Illustrator."
   },
   
   // 5. AURORIX (The Mountain Sunset) - Likely logo4.jpg
   {
-    src: "logos/images/logo/logo4.webp", 
+    src: "./images/logo/logo4.webp", 
     caption: "Aurorix: Adventure and Outdoor Gear",
     description: "Vibrant mountain and sunset silhouette logo, using bold geometry and warm gradients to evoke a sense of adventure and the outdoors. Designed in Adobe Illustrator."
   },
